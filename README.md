@@ -1,26 +1,28 @@
-<!-- ===================== HEADER BANNER ===================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Tarun%20Chandra%20Das&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend-Focused%20AI%20Engineer%20%7C%20RAG%20%26%20REST%20APIs&descAlignY=60&descSize=18" width="100%" />
+
+# Tarun Chandra Das
+
+### Backend-Focused AI Engineer | RAG & REST APIs
+
 </div>
 
-<!-- ===================== TYPING ANIMATION ===================== -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Backend-Focused+AI+Engineer+%F0%9F%A4%96;Building+RAG+%26+LLM-powered+Products;Spring+Boot+%7C+Node.js+%7C+REST+APIs;Secure+Auth+%26+Database+Design;Turning+Ideas+Into+Code+%F0%9F%9A%80" alt="Typing SVG" />
+  <a href="https://github.com/0tarun">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Backend-Focused+AI+Engineer;Building+RAG+and+LLM-powered+Products;Spring+Boot+%7C+Node.js+%7C+REST+APIs;Secure+Auth+and+Database+Design;Turning+Ideas+Into+Code" alt="Typing SVG" />
+  </a>
 </p>
 
-<!-- ===================== BADGES ===================== -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=0tarun&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="profile views" />
   <img src="https://img.shields.io/github/followers/0tarun?label=Followers&style=for-the-badge&logo=github&color=181717" alt="followers" />
   <img src="https://img.shields.io/github/stars/0tarun?label=Stars&style=for-the-badge&logo=github&color=yellow" alt="stars" />
 </p>
 
-<!-- ===================== SOCIAL LINKS ===================== -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://YOUR-PORTFOLIO-URL" target="_blank">
+  <a href="https://YOUR-PORTFOLIO-URL">
     <img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="mailto:tarunchandradas91@gmail.com">
@@ -35,7 +37,7 @@
 <img align="right" height="170" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" />
 
 - 🎓 CSE graduate (2026) from **United International University**, Bangladesh 🇧🇩
-- 💼 **Backend-Focused AI Engineer** at **Agnos Ltd**
+- 💼 **Backend-Focused AI Engineer** at **IIAcademy**
 - 🤖 I build **RAG chatbots**, AI-powered messaging, and content automation
 - 🔐 I specialize in **RESTful APIs, database design, JWT auth & RBAC**
 - 🔬 Research-oriented, problem-solving mindset
@@ -50,7 +52,7 @@
 
 | Role | Company | Duration |
 |------|---------|----------|
-| **Backend-Focused AI Engineer** | [Agnos Ltd](https://agnosgroup.com) | Sep 2024 – Oct 2026 |
+| **Backend-Focused AI Engineer** | IIAcademy | Sep 2024 – Oct 2026 |
 
 - 🏫 **School Management System**: Backend for admission, attendance, fees and results automation
 - 💬 **Springlaer**: AI-powered customer support and multi-channel messaging platform
@@ -125,7 +127,11 @@
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=0tarun&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF" alt="activity graph" />
+  <img src="https://ghchart.rshah.org/38BDF8/0tarun" alt="0tarun contribution chart" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=0tarun&theme=tokyonight" alt="profile details" />
 </p>
 
 ---
@@ -148,7 +154,7 @@
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/0tarun/0tarun/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
+  <img src="https://raw.githubusercontent.com/0tarun/0tarun/output/github-snake-dark.svg" alt="snake animation" />
 </p>
 
 ---
@@ -162,7 +168,6 @@
   </a>
 </p>
 
-<!-- ===================== FOOTER ===================== -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer" width="100%" />
-</div>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&color=38BDF8&center=true&vCenter=true&width=500&lines=Thanks+for+visiting!+Let's+build+something+great." alt="footer" />
+</p>
