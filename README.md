@@ -122,19 +122,6 @@
   <img src="https://streak-stats.demolab.com/?user=0tarun&theme=tokyonight&hide_border=true&background=0D1117" alt="streak" />
 </p>
 
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/38BDF8/0tarun" alt="0tarun contribution chart" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=0tarun&theme=tokyonight" alt="profile details" />
-</p>
-
----
 
 ## 🏆 Certifications & Awards
 
